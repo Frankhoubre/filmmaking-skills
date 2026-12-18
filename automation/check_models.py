@@ -103,7 +103,7 @@ def format_markdown(hits: list[dict[str, object]]) -> str:
             "---",
             "### Next Step (Draft Skill via Claude Code / Antigravity)",
             "If this release deserves a dedicated skill, run your agent with `automation/new-model-skill-prompt.md` + `knowledge/frank-directing-dna.md` to generate:",
-            "1. A draft `skills/<model>-director/SKILL.md` rooted in Frank's directing rules",
+            "1. A draft `plugin/skills/<model>-director/SKILL.md` rooted in Frank's directing rules",
             "2. The **3-shot directorial stress-test protocol** (dynamic angle, close-up emotion, spatial continuity)",
             "3. Draft launch hooks for YouTube / X / LinkedIn",
         ]

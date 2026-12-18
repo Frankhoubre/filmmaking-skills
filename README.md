@@ -37,7 +37,7 @@ npx skills add frankhoubre/filmmaking-skills --skill ai-cinematographer
 
 ### Manual / Claude Web & Desktop
 
-Download any skill folder inside [`skills/`](./skills) as a `.zip` and upload it in Claude (`Skills` / `Plugins -> Add -> Upload`).
+Download any skill folder inside [`plugin/skills/`](./plugin/skills) as a `.zip` and upload it in Claude (`Skills` / `Plugins -> Add -> Upload`), or install directly from the official Claude Plugin Directory using subfolder `plugin`.
 
 ---
 
@@ -45,9 +45,9 @@ Download any skill folder inside [`skills/`](./skills) as a `.zip` and upload it
 
 | Skill | Category | What it does | Best for |
 | :--- | :--- | :--- | :--- |
-| **[`ai-cinematographer`](./skills/ai-cinematographer/SKILL.md)** | Pillar (Evergreen) | Turns any scene idea into anti-slop, camera-first shots driven by spatial blocking, close-ups, and physical emotion (includes a *Lost Garden* dark-fantasy worked example). | Directing individual scenes & crafting model-agnostic video prompts |
-| **[`script-to-shotlist`](./skills/script-to-shotlist/SKILL.md)** | Pillar (Evergreen) | Converts a concept or script (`.fountain`, prose, dialogue) into a full director's technical shot breakdown (*découpage technique*) ready for production. | Planning multi-shot sequences, storyboards & full short films |
-| **[`muse-video-2-director`](./skills/muse-video-2-director/SKILL.md)** | Model Release | Directs 4s–30s multi-beat sequences, continuations, edits, native audio, and multimodal references for Meta **Muse Video 2 (`muse-video-2.0`)**. | Getting true cinema out of Muse Video 2 without generic AI slop |
+| **[`ai-cinematographer`](./plugin/skills/ai-cinematographer/SKILL.md)** | Pillar (Evergreen) | Turns any scene idea into anti-slop, camera-first shots driven by spatial blocking, close-ups, and physical emotion (includes a *Lost Garden* dark-fantasy worked example). | Directing individual scenes & crafting model-agnostic video prompts |
+| **[`script-to-shotlist`](./plugin/skills/script-to-shotlist/SKILL.md)** | Pillar (Evergreen) | Converts a concept or script (`.fountain`, prose, dialogue) into a full director's technical shot breakdown (*découpage technique*) ready for production. | Planning multi-shot sequences, storyboards & full short films |
+| **[`muse-video-2-director`](./plugin/skills/muse-video-2-director/SKILL.md)** | Model Release | Directs 4s–30s multi-beat sequences, continuations, edits, native audio, and multimodal references for Meta **Muse Video 2 (`muse-video-2.0`)**. | Getting true cinema out of Muse Video 2 without generic AI slop |
 
 > **New video model skills** (Kling, Veo, Seedance, Runway, etc.) are added only for major releases — always grounded in the same camera-first directing method and verified against a real 3-shot directorial stress test.
 

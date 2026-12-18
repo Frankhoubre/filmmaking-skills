@@ -10,7 +10,7 @@ Use this prompt with **Claude Code** (manually or triggered from a GitHub Issue 
 You are helping filmmaker Frank Houbre create a new open-source AI video directing skill for the model: <MODEL_NAME> (official docs / release notes: <OFFICIAL_URL>).
 
 STEP 1 — MANDATORY CONTEXT
-Read `knowledge/frank-directing-dna.md` and `skills/ai-cinematographer/SKILL.md` first.
+Read `knowledge/frank-directing-dna.md` and `plugin/skills/ai-cinematographer/SKILL.md` first.
 Every rule in Frank's directing DNA is NON-NEGOTIABLE:
 - Think like a physical camera (camera feel, focal length, exact angle, motivated movement or stillness).
 - Break default centered eye-level AI framing with dynamic angles.
@@ -31,7 +31,7 @@ Inspect the official documentation for <MODEL_NAME> and extract ONLY verified te
 Do NOT repeat marketing hype as verified fact. Clearly mark anything untested by Frank as "[To verify in real test]".
 
 STEP 3 — CREATE DRAFT SKILL (ON A NEW BRANCH / DRAFT PR)
-Create `skills/<model-slug>-director/` following the exact skills.sh Agent Skills spec:
+Create `plugin/skills/<model-slug>-director/` following the exact skills.sh Agent Skills spec:
 - `SKILL.md` (valid YAML frontmatter: `name` matching folder, sharp `description`, `license: MIT`, `metadata` with author Frank Houbre)
 - `references/model-specs.md` (verified specs + "[To verify in real test]" placeholders for Frank's real-world findings)
 - `references/test-protocol.md` — Design a 3-shot stress test for Frank to run in 15 minutes before publishing:
