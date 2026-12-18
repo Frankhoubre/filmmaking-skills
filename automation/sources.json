@@ -1,0 +1,44 @@
+{
+  "keywords": [
+    "video generation",
+    "text-to-video",
+    "image-to-video",
+    "muse video",
+    "kling",
+    "veo",
+    "seedance",
+    "sora",
+    "runway gen",
+    "wan 2",
+    "hailuo",
+    "minimax video",
+    "luma ray",
+    "pika",
+    "vidu",
+    "pixverse",
+    "hunyuanvideo",
+    "ltx-video"
+  ],
+  "feeds": [
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml"
+    },
+    {
+      "name": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/rss.xml"
+    },
+    {
+      "name": "Replicate Blog",
+      "url": "https://replicate.com/blog/rss"
+    },
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml"
+    },
+    {
+      "name": "fal.ai Blog",
+      "url": "https://blog.fal.ai/rss/"
+    }
+  ]
+}

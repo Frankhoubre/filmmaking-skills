@@ -1,0 +1,55 @@
+name: AI Video Model Radar
+
+on:
+  schedule:
+    # Runs once daily at 07:30 UTC (free on public GitHub repositories)
+    - cron: "30 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  check-models:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run zero-cost model radar
+        id: radar
+        run: |
+          python3 automation/check_models.py --update-seen --markdown-out /tmp/radar_report.md > /tmp/radar_output.json
+          COUNT=$(python3 -c "import json; print(json.load(open('/tmp/radar_output.json'))['count'])")
+          echo "count=$COUNT" >> "$GITHUB_OUTPUT"
+
+      - name: Commit updated seen_models.json
+        if: steps.radar.outputs.count != '0'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add automation/seen_models.json
+          git diff --cached --quiet || git commit -m "chore(radar): record detected model signals"
+          git push
+
+      - name: Open GitHub Issue for Frank's review
+        if: steps.radar.outputs.count != '0'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const body = fs.readFileSync('/tmp/radar_report.md', 'utf8');
+            const date = new Date().toISOString().slice(0, 10);
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: `[Model Radar] New AI video model signal (${date})`,
+              body,
+              labels: ['model-radar']
+            });

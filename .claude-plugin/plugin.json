@@ -1,0 +1,22 @@
+{
+  "name": "frank-houbre-filmmaking-skills",
+  "version": "0.1.0",
+  "description": "Anti-AI-slop filmmaking and cinematography skills for AI agents. Camera-first directing, spatial blocking, close-up intimacy, and technical shot breakdowns by filmmaker Frank Houbre.",
+  "author": {
+    "name": "Frank Houbre",
+    "url": "https://frankhoubre.com"
+  },
+  "homepage": "https://screenweaver.ai",
+  "repository": "https://github.com/frankhoubre/filmmaking-skills",
+  "license": "MIT",
+  "keywords": [
+    "filmmaking",
+    "cinematography",
+    "ai-video",
+    "shotlist",
+    "storyboard",
+    "directing",
+    "screenweaver",
+    "prompting"
+  ]
+}
